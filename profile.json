@@ -1,0 +1,22 @@
+{
+    "name": "Maram Alazab",
+    "job_title": "AI Engineer",
+    "education": "MSc in Computer Science",
+    "skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "Generative AI",
+        "Computer Vision"
+    ],
+    "experience": "4 years of experience in AI",
+    "projects": [
+        "RAG System",
+        "Database AI Agent",
+        "Image Classification System"
+    ],
+    "research_interests": [
+        "Artificial Intelligence",
+        "Large Language Models"
+    ]
+}
